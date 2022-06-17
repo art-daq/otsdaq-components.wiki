@@ -3,10 +3,10 @@
 ## Quickstart instructions:
 
 This code is an extension of the
-[***otsdaq***](https://cdcvs.fnal.gov/redmine/projects/otsdaq) project
+[***otsdaq***](https://github.com/art-daq/otsdaq) project
 and requires it to function. To setup *otsdaq* use the instructions
 listed
-[**here**](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Instructions_for_using_MRB_with_OTSDAQ)
+[**here**](https://github.com/art-daq/otsdaq/wiki/Instructions_for_using_MRB_with_OTSDAQ)
 for installing the core *otsdaq* packages. **This must be done first!**
 Once the *otsdaq* core dependencies are set up, the components package
 can be included.
@@ -60,9 +60,6 @@ Configuration files are kept in
 
 ## Useful links
 
-Wiki syntax
-[**Here**](https://cdcvs.fnal.gov/redmine/projects/fermi-redmine/wiki/RedmineWikiFormatting)
-
 Instructions for setting up main version of OTSDAQ using MRB:
 [**Off-the-Shelf
-DAQ**](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Instructions_for_using_MRB_with_OTSDAQ)
+DAQ**](https://github.com/art-daq/otsdaq/wiki/Instructions_for_using_MRB_with_OTSDAQ)
